@@ -1,0 +1,23 @@
+{
+  // Organizza automaticamente gli using al salvataggio
+  "editor.codeActionsOnSave": {
+    "source.addMissingImports": "explicit",
+    "source.organizeImports": "explicit"
+  },
+
+  // Abilita suggerimenti automatici
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+
+  // C# specifico
+  "csharp.inlayHints.enableInlayHintsForParameters": true,
+  "csharp.inlayHints.enableInlayHintsForLiteralParameters": true,
+  "csharp.inlayHints.enableInlayHintsForObjectCreationParameters": true,
+
+  // Formattazione automatica
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true
+}
